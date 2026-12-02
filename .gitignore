@@ -1,0 +1,8 @@
+# Advent of Code asks that puzzle text and inputs are not shared publicly.
+# See https://adventofcode.com/about
+input.txt
+brief.txt
+brief_input.txt
+
+# PhpStorm project settings (specific to this machine)
+.idea/
